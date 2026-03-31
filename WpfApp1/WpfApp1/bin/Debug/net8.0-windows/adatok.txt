@@ -1,0 +1,30 @@
+Bodri;Kutya;Labrador;5;22
+Cirmi;Macska;Perzsa;3;4
+Max;Kutya;Német juhász;6;30
+Luna;Macska;Sziámi;2;3
+Bella;Kutya;Bulldog;4;20
+Milo;Macska;Maine Coon;5;6
+Rocky;Kutya;Boxer;7;28
+Kitty;Macska;Brit rövidszőrű;4;5
+Charlie;Kutya;Tacskó;3;10
+Simba;Macska;Bengáli;2;4
+Buddy;Kutya;Golden retriever;6;25
+Lucy;Macska;Ragdoll;3;5
+Daisy;Kutya;Uszkár;5;12
+Oliver;Macska;Skót lógófülű;4;4
+Toby;Kutya;Beagle;3;15
+Lily;Macska;Abesszin;2;3
+Jack;Kutya;Husky;4;23
+Chloe;Macska;Norvég erdei;5;6
+Zeus;Kutya;Dobermann;6;35
+Nala;Macska;Európai rövidszőrű;3;4
+Oscar;Kutya;Corgi;2;12
+Mia;Macska;Sphynx;4;3
+Leo;Kutya;Rottweiler;7;40
+Zoe;Macska;Sziámi;2;3
+Bruno;Kutya;Vizsla;5;22
+Gracie;Macska;Perzsa;6;5
+Sam;Kutya;Terrier;3;11
+Coco;Macska;Burmilla;2;4
+Buster;Kutya;Mopsz;4;9
+Pepper;Macska;Brit rövidszőrű;5;5
